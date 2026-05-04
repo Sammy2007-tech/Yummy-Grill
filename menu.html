@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Menu | Yummy Grill</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="index.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffb59e",
+                        "primary-container": "#ff571a",
+                        "on-primary": "#5e1700",
+                        "on-primary-container": "#521300",
+                        "on-surface": "#fcdcd3",
+                        "on-surface-variant": "#e6beb2",
+                        "surface": "#1f0f0b",
+                        "surface-container": "#2d1b16",
+                        "surface-container-high": "#382620",
+                        "surface-container-highest": "#44302a",
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "unit": "8px",
+                        "element-gap": "16px",
+                        "gutter": "20px",
+                        "section-gap": "80px",
+                        "container-margin": "24px"
+                    },
+                    fontFamily: {
+                        "h1": ["Plus Jakarta Sans"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+    <!-- Top Navigation Bar -->
+    <nav class="nav-dock rounded-full mt-6 sticky top-6 mx-auto flex justify-between items-center w-[92%] max-w-6xl px-8 py-3 z-50">
+        <div class="text-2xl font-black italic text-orange-500 drop-shadow-[0_2px_4px_rgba(255,77,0,0.3)] font-['Plus_Jakarta_Sans']">
+            Yummy Grill
+        </div>
+        <div class="flex gap-4 md:gap-8 items-center overflow-x-auto no-scrollbar">
+            <a class="nav-link text-zinc-400 hover:text-white transition-colors text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="index.html">Overview</a>
+            <a class="nav-link active text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="menu.html">Menu</a>
+            <a class="nav-link text-zinc-400 hover:text-white transition-colors text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="reviews.html">Reviews</a>
+            <a class="nav-link text-zinc-400 hover:text-white transition-colors text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="about.html">About</a>
+        </div>
+
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-container-margin py-section-gap space-y-section-gap">
+        <section class="space-y-element-gap">
+            <div class="flex flex-col md:flex-row justify-between items-end gap-6">
+                <div>
+                    <h1 class="text-5xl font-black text-on-surface">Our Signature <span class="text-primary-container italic">Menu</span></h1>
+                    <p class="text-on-surface-variant max-w-md mt-2">Carefully curated for the ultimate sensory satisfaction. From the flame to your plate.</p>
+                </div>
+                <div class="flex gap-2 bg-surface-container-high p-1 rounded-full border border-white/5">
+                    <button class="px-6 py-2 bg-primary-container text-on-primary-container rounded-full font-bold">Grills</button>
+                    <button class="px-6 py-2 text-on-surface-variant hover:text-on-surface transition-colors">Sides</button>
+                    <button class="px-6 py-2 text-on-surface-variant hover:text-on-surface transition-colors">Drinks</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-12">
+                <!-- Menu Item 1 -->
+                <div class="glass-card p-6 rounded-lg ambient-glow flex flex-col gap-4 group">
+                    <div class="overflow-hidden rounded-lg">
+                        <img class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmJAH0lsdi61r6SSNXf4xmg1jDwzXRICHmZJCoqBxwbwVyS00nTl3JcxHeULM_9ludn208d1-IbGt_zI1Z_H7HCnNyZlOV41Eel7ByPDwBqOQTqaYb9J6jDZEQESl7eDtU4CG8jzoqN2hVl3U4wIDFHrKzwLVSMHRr9mQdLMURZWHiYo_N_25UzYskycukU__kaeX4ivcXvJZdMkw73jdaVxPmkv9wt9PtAEA6Il1r4toALU8qLZnOGNyblIP5t-z7O5dXHvbJqzE" alt="Volcano Fries">
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-black text-on-surface">Volcano Fries</h3>
+                            <p class="text-on-surface-variant text-sm">Spicy, crunchy, and dangerously addictive.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="glass-card p-6 rounded-lg ambient-glow flex flex-col gap-4 group">
+                    <div class="overflow-hidden rounded-lg">
+                        <img class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANAc5H_PADugfu0s8UZJOk_V4CREh8ZD0e5rijzrL-AIKu8Bf_qdVY75oXkeu4-vfB-BGu8jQopK6o_2UnHlYHGQuNv0bcNWGQdblr1zlJOWuXX7UJ9Gg3YfGrWXRunwa2IZBmJIqpsLT3X3O7YHohhZiRyvGM4gyuKScoO4LvT-pEcKqm-fFvAkuDrmX6EFrA8tLrkptE_NYSqcCEHYOXaCiyu89Y67JrKqxfL9Pr8yKkK40kJEuAvOWuiYXUNuME-cRoEEMiVCc" alt="The Delta Giant">
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-black text-on-surface">The Delta Giant</h3>
+                            <p class="text-on-surface-variant text-sm">Double beef patty with smoky local spices.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="glass-card p-6 rounded-lg ambient-glow flex flex-col gap-4 group">
+                    <div class="overflow-hidden rounded-lg">
+                        <img class="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8yGLbiWnIBmnarHmjS7PH0QraTquYo-jwoOl0PVlJwzdqNvM1r2i9hMlSEj0HI0iF61SIy1osa9iCQ5Z2fGVe_qhhE2K806JWMMF32T6QbVqoRJG7FGYDOIov-G-FATb4aJSzY4RJX1woyAoTLl-2Sb5ZCocSi64uj2EXdel1F_GBbjWxKzUmE4gMRwUHkEyF7Lr7cjuP_nknNxuFRh5erLTUSCEdL540MNVuww-fIGag-JZCjB20KTWAB8L_8rd5bzlycqWXvo4" alt="Sizzling Wings">
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-2xl font-black text-on-surface">Sizzling Wings</h3>
+                            <p class="text-on-surface-variant text-sm">8 pieces of honey-glazed grill fire.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section (New) -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+            <div class="relative rounded-xl overflow-hidden group">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqXvs5jzBzky5b7TloMCivIVHDAQoGvg5J3r2ih1gUrFHpFZ6Yw0WtV47F9kwXRmdEnjueA__CMpYIKcIPyZlQbIlis52eOCjBmZWWN2frlWh8e3Ncx4b3Q2G9U7gg4eZ5x_DtHlotmurSaBadJP0wgz6RXxWe_wTN843jQs54wdG4DjHP6BHrHDnK2C8SPJFt79VOCdh5PkCRxDFHVbyfCW12JUneCZBghCn8j0Tjgi69I1ckHIQiiw916bgevppKTUOJDnl0Y_4" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-700" alt="Special Deal">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 flex flex-col justify-end p-8">
+                    <span class="text-orange-500 font-bold uppercase tracking-widest text-xs">Weekend Special</span>
+                    <h3 class="text-3xl font-black text-white mt-2">Family Grill Platter</h3>
+                    <p class="text-zinc-300 mt-2">Save 20% on our signature platter every Saturday.</p>
+                </div>
+            </div>
+            <div class="glass-card p-12 rounded-xl flex flex-col justify-center text-center space-y-6">
+                <h3 class="text-3xl font-black text-on-surface">Hungry for more?</h3>
+                <p class="text-on-surface-variant">We deliver right to your doorstep.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 w-full py-16 border-t border-zinc-800/50 flex flex-col md:flex-row justify-between items-center px-10 gap-8">
+        <div class="flex flex-col gap-4">
+            <div class="text-xl font-black text-white">Yummy Grill</div>
+            <p class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-500 max-w-xs">Serving the most authentic and premium grill experience in Delta State. Quality you can taste, service you can feel.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-10">
+            <div class="flex flex-col gap-4">
+                <span class="text-orange-500 font-bold text-xs uppercase tracking-widest">Connect</span>
+                <a class="text-sm text-zinc-500 hover:text-orange-400 transition-colors" href="#">0810 102 4448</a>
+                <a class="text-sm text-zinc-500 hover:text-orange-400 transition-colors" href="#">Instagram</a>
+            </div>
+            <div class="flex flex-col gap-4">
+                <span class="text-orange-500 font-bold text-xs uppercase tracking-widest">Location</span>
+                <a class="text-sm text-zinc-500 hover:text-orange-400 transition-colors" href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="text-center md:text-right">
+            <p class="text-sm text-zinc-500">© 2024 Yummy Grill and Fries.</p>
+            <div class="flex gap-4 mt-4 justify-center md:justify-end">
+                <span class="material-symbols-outlined text-zinc-500 hover:text-orange-500 cursor-pointer transition-colors">social_leaderboard</span>
+                <span class="material-symbols-outlined text-zinc-500 hover:text-orange-500 cursor-pointer transition-colors">share</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

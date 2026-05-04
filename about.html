@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us | Yummy Grill</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="index.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffb59e",
+                        "primary-container": "#ff571a",
+                        "on-primary": "#5e1700",
+                        "on-primary-container": "#521300",
+                        "on-surface": "#fcdcd3",
+                        "on-surface-variant": "#e6beb2",
+                        "surface": "#1f0f0b",
+                        "surface-container": "#2d1b16",
+                        "surface-container-high": "#382620",
+                        "surface-container-highest": "#44302a",
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "unit": "8px",
+                        "element-gap": "16px",
+                        "gutter": "20px",
+                        "section-gap": "80px",
+                        "container-margin": "24px"
+                    },
+                    fontFamily: {
+                        "h1": ["Plus Jakarta Sans"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+    <!-- Top Navigation Bar -->
+    <nav class="nav-dock rounded-full mt-6 sticky top-6 mx-auto flex justify-between items-center w-[92%] max-w-6xl px-8 py-3 z-50">
+        <div class="text-2xl font-black italic text-orange-500 drop-shadow-[0_2px_4px_rgba(255,77,0,0.3)] font-['Plus_Jakarta_Sans']">
+            Yummy Grill
+        </div>
+        <div class="flex gap-4 md:gap-8 items-center overflow-x-auto no-scrollbar">
+            <a class="nav-link text-zinc-400 hover:text-white transition-colors text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="index.html">Overview</a>
+            <a class="nav-link text-zinc-400 hover:text-white transition-colors text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="menu.html">Menu</a>
+            <a class="nav-link text-zinc-400 hover:text-white transition-colors text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="reviews.html">Reviews</a>
+            <a class="nav-link active text-xs md:text-base font-['Plus_Jakarta_Sans'] font-medium tracking-tight whitespace-nowrap" href="about.html">About</a>
+        </div>
+
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-container-margin py-section-gap space-y-section-gap">
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <h1 class="text-5xl font-black text-on-surface">Our <span class="text-primary-container italic">Smoky Story</span></h1>
+                <p class="text-on-surface-variant text-lg leading-relaxed">Founded in 2024, Yummy Grill was born from a simple obsession: finding the perfect sear. We believe that grilling isn't just a cooking method; it's a performance.</p>
+                <p class="text-on-surface-variant text-lg leading-relaxed">Our secret? A bespoke blend of local Delta spices and premium charcoal that infuses every dish with an unmistakable smoky depth that you can't find anywhere else.</p>
+                <div class="pt-4">
+                    <button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-bold clay-button">Learn More About Our Process</button>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqXvs5jzBzky5b7TloMCivIVHDAQoGvg5J3r2ih1gUrFHpFZ6Yw0WtV47F9kwXRmdEnjueA__CMpYIKcIPyZlQbIlis52eOCjBmZWWN2frlWh8e3Ncx4b3Q2G9U7gg4eZ5x_DtHlotmurSaBadJP0wgz6RXxWe_wTN843jQs54wdG4DjHP6BHrHDnK2C8SPJFt79VOCdh5PkCRxDFHVbyfCW12JUneCZBghCn8j0Tjgi69I1ckHIQiiw916bgevppKTUOJDnl0Y_4" class="w-full h-40 object-cover rounded-lg shadow-lg" alt="Kitchen">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5VNAoyG9CmxBxt9vNoP7Qs03naArjrnA4VL43IFTDfwk9i22qF-LVdEyhLgDwhzAibgtB0zmoNA_70J-4i2LbVFrNUsvwNSOdFhyJXKAseC3PExKYyIEG-hwh9MBwcqjBRnDgomde7hT27CspQnvtRNPa7vqgFayWtriw7eg-_F-94uY9Ml8RTXwtS3amt4mUZTw4WnG0yCeDnIm_pahMlw7wNvhzH76tYVkTtBDgbwRnbAnmG0MQmiE7fHLavbgNKh2UqYQf5Rk" class="w-full h-40 object-cover rounded-lg shadow-lg mt-8" alt="Corn">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkSvMCLcW9BASaSV4kUtQolIhSzMYPqjGZTg_h3XYsiSiFeLIXydWrG0ZT2DNAfXmjlYSWqcxJGtCT2Fpyj8pUplVdvCs6I7Rjvw6vjIVXq8RLHYKjlqvas1Iy77bljhOvYpCGiiEtyuKXwuogTqXlqLbpPl0D9mWcpqdYXTNtH6AByq9cJCfdsllUNrD44ImYK3SDV7AqPrWxQKIrjHjVm7Ub0OFZqTK23cU3oLLfxKo-hBKKqqhl1VHvF0krdZ6GNhzGgh3LZvU" class="w-full h-40 object-cover rounded-lg shadow-lg" alt="Salad">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ44R1xnEI8ATbTw0TCqYHS2mCYejBmwe370uEw7NSvdMbZXnQn4ER_1zZnKOMJ5AC1Dn5kscBCh6832IEODxergIYOPZ_JTeDoAf4gw_nUwObSepVz4cPnN3ZAS9S8oqVOrolaimDXYFTkefW-lIqSctttX5cs6za1h1yT_T3sylFj4Igiy-FXnuznbQdsvBoCmSpjCijrr3y4ZVkF11a4-jwiAC3Vx3M6NXBFP7fvcyrOrgfxrbCXbtvdpy-CMwfGLw9K7kbwKQ" class="w-full h-40 object-cover rounded-lg shadow-lg mt-8" alt="Ribs">
+            </div>
+        </section>
+
+        <!-- Visual Journey Section -->
+        <section class="space-y-element-gap">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <h2 class="text-4xl font-black text-on-surface">Visual Journey</h2>
+                <div class="flex p-1 bg-surface-container-low rounded-full border border-white/5 overflow-x-auto max-w-full">
+                    <button class="px-6 py-2 bg-white/10 text-on-surface rounded-full text-sm font-bold">All</button>
+                    <button class="px-6 py-2 text-on-surface-variant hover:text-on-surface text-sm transition-colors">Menu</button>
+                    <button class="px-6 py-2 text-on-surface-variant hover:text-on-surface text-sm transition-colors">Videos</button>
+                    <button class="px-6 py-2 text-on-surface-variant hover:text-on-surface text-sm transition-colors">Street View</button>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+                <div class="col-span-2 row-span-2 relative group overflow-hidden rounded-xl shadow-xl">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqXvs5jzBzky5b7TloMCivIVHDAQoGvg5J3r2ih1gUrFHpFZ6Yw0WtV47F9kwXRmdEnjueA__CMpYIKcIPyZlQbIlis52eOCjBmZWWN2frlWh8e3Ncx4b3Q2G9U7gg4eZ5x_DtHlotmurSaBadJP0wgz6RXxWe_wTN843jQs54wdG4DjHP6BHrHDnK2C8SPJFt79VOCdh5PkCRxDFHVbyfCW12JUneCZBghCn8j0Tjgi69I1ckHIQiiw916bgevppKTUOJDnl0Y_4" alt="Kitchen">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-bold">The Kitchen Fire</span>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-xl shadow-xl">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5VNAoyG9CmxBxt9vNoP7Qs03naArjrnA4VL43IFTDfwk9i22qF-LVdEyhLgDwhzAibgtB0zmoNA_70J-4i2LbVFrNUsvwNSOdFhyJXKAseC3PExKYyIEG-hwh9MBwcqjBRnDgomde7hT27CspQnvtRNPa7vqgFayWtriw7eg-_F-94uY9Ml8RTXwtS3amt4mUZTw4WnG0yCeDnIm_pahMlw7wNvhzH76tYVkTtBDgbwRnbAnmG0MQmiE7fHLavbgNKh2UqYQf5Rk" alt="Corn">
+                </div>
+                <div class="relative group overflow-hidden rounded-xl shadow-xl">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkSvMCLcW9BASaSV4kUtQolIhSzMYPqjGZTg_h3XYsiSiFeLIXydWrG0ZT2DNAfXmjlYSWqcxJGtCT2Fpyj8pUplVdvCs6I7Rjvw6vjIVXq8RLHYKjlqvas1Iy77bljhOvYpCGiiEtyuKXwuogTqXlqLbpPl0D9mWcpqdYXTNtH6AByq9cJCfdsllUNrD44ImYK3SDV7AqPrWxQKIrjHjVm7Ub0OFZqTK23cU3oLLfxKo-hBKKqqhl1VHvF0krdZ6GNhzGgh3LZvU" alt="Salad">
+                </div>
+                <div class="col-span-2 relative group overflow-hidden rounded-xl shadow-xl">
+                    <div class="absolute inset-0 flex items-center justify-center z-10">
+                        <span class="material-symbols-outlined text-white text-6xl drop-shadow-lg" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+                    </div>
+                    <img class="w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA80Nui2vjO6hZxkOyfOqt2B_QKj87DyzW3_IlOiPCWGoqB5Q_EeK4Z_S1A7w3fmYY8pK_8dbI5kEbie66bkF9xd_0CJ6BMYf8sVf6byGsAWgHt41mIXP6m7C58fHeAI7J-XDxH4a6dhUHqZqu9pRa2ANNALoF_201TQJIH7MTA6m0roagKl9RjCoN15-s9C1i-PkTIJCCdAJmhIGHze1eEfEZ4c9UyZV84dDCfzY49rTEW7e-nRyqyTNVbyjXiHbIkY7DxFczV9c4" alt="Video">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 w-full py-16 border-t border-zinc-800/50 flex flex-col md:flex-row justify-between items-center px-10 gap-8">
+        <div class="flex flex-col gap-4">
+            <div class="text-xl font-black text-white">Yummy Grill</div>
+            <p class="font-['Plus_Jakarta_Sans'] text-sm text-zinc-500 max-w-xs">Serving the most authentic and premium grill experience in Delta State. Quality you can taste, service you can feel.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-10">
+            <div class="flex flex-col gap-4">
+                <span class="text-orange-500 font-bold text-xs uppercase tracking-widest">Connect</span>
+                <a class="text-sm text-zinc-500 hover:text-orange-400 transition-colors" href="#">0810 102 4448</a>
+                <a class="text-sm text-zinc-500 hover:text-orange-400 transition-colors" href="#">Instagram</a>
+            </div>
+            <div class="flex flex-col gap-4">
+                <span class="text-orange-500 font-bold text-xs uppercase tracking-widest">Location</span>
+                <a class="text-sm text-zinc-500 hover:text-orange-400 transition-colors" href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="text-center md:text-right">
+            <p class="text-sm text-zinc-500">© 2024 Yummy Grill and Fries.</p>
+            <div class="flex gap-4 mt-4 justify-center md:justify-end">
+                <span class="material-symbols-outlined text-zinc-500 hover:text-orange-500 cursor-pointer transition-colors">social_leaderboard</span>
+                <span class="material-symbols-outlined text-zinc-500 hover:text-orange-500 cursor-pointer transition-colors">share</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
